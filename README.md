@@ -11,7 +11,7 @@
 
 ## 🧠 About me
 
-Data Scientist with 2+ years of experience building end-to-end NLP and LLM pipelines for real clients across strategic communications, healthcare, and retail.
+Data Scientist with 2+ years of experience in NLP and LLMs. Currently at Sectorea, assigned to BBVA AI Factory, evaluating and optimizing agentic RAG systems. Previously at LLYC, building end-to-end NLP and LLM pipelines for brand reputation analysis, social listening, narrative intelligence and LLM visibility monitoring.
 
 I specialize in turning unstructured data into actionable insights — combining text mining, topic modeling, sentiment analysis, and generative AI to solve real business problems. I've processed datasets of 400,000+ records and delivered solutions directly consumed by external clients.
 
